@@ -1,0 +1,21 @@
+bin/
+obj/
+tests/**/bin/
+tests/**/obj/
+.vs/
+*.user
+*.suo
+
+# 构建/发布产物
+dist/
+
+# AI 助手本地文件（不提交）
+.workbuddy-ai/
+.workbuddy/
+.claude/
+.cursor/
+.codex/
+.aider*
+
+# 本地辅助脚本（不提交）
+tools/
