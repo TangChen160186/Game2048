@@ -34,6 +34,16 @@
 
 ## 运行
 
+### 直接运行发布版（推荐）
+
+双击运行：
+
+```text
+dist\Game2048-win-x64\Game2048.exe
+```
+
+这是自包含的单文件 Windows x64 版本，不需要预先安装 .NET；`Assets` 文件夹需与 `Game2048.exe` 保持在同一目录。
+
 ### 从源码运行
 
 需要 .NET 11 SDK（开发环境为 11.0.101）：
@@ -106,6 +116,7 @@ dist\Game2048-win-x64\Game2048.exe --demo gameover
 
 ```text
 2048/
+├─ Program.cs                 入口，解析 --demo 参数
 ├─ Game2048.sln               解决方案（主工程 + 测试工程）
 ├─ README.md
 ├─ src/Game2048/               主工程
